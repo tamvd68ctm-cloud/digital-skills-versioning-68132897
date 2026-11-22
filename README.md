@@ -52,3 +52,31 @@ Dữ liệu mô tả các hoạt động học tập, số giờ
 
 học và tiến độ hoàn thành.
 
+
+
+\## Phân biệt Commit, Branch, Push và Pull
+
+
+
+Commit là thao tác ghi lại những thay đổi của dự án
+
+vào lịch sử phiên bản.
+
+
+
+Branch là nhánh làm việc riêng, giúp phát triển hoặc
+
+chỉnh sửa nội dung mà không ảnh hưởng trực tiếp đến main.
+
+
+
+Push là thao tác đưa các commit từ máy tính lên
+
+repository trên GitHub.
+
+
+
+Pull là thao tác lấy những thay đổi mới từ GitHub
+
+về máy tính và tích hợp vào nhánh đang làm việc.
+
